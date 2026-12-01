@@ -1,4 +1,4 @@
-# Hi, I'm **Weizhi Peng** (Miraclove)
+# Hi, I'm **Jimmy Peng**
 
 **Software Developer & Machine Learning Engineer — building high‑efficiency AI applications**
 
