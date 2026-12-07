@@ -1,8 +1,19 @@
 # Hi, I'm **Jimmy Peng**
 
-**Software Developer & Machine Learning Engineer — building high‑efficiency AI applications**
+**Robotics Software & Machine Learning Engineer**
 
 [Website](https://pengwz.info) · [GitHub](https://github.com/Miraclove) · [LinkedIn](https://www.linkedin.com/in/weizhi-peng-uk/) · Email: jimpeng98@gmail.com · Ontario, Canada
+
+---
+
+## 🤖 Current Work at Human Computer Lab
+
+In Toronto, I train and fine-tune perception–action models for robots and design the onboard software architecture for sensing, behavior, and motion control.
+
+* **Robot learning and data** — I build and clean versioned multimodal datasets, including sensor synchronization and calibration. My model work spans vision-language-action (VLA), diffusion, and world models.
+* **Simulation and on-robot evaluation** — I use MuJoCo and Isaac Lab for robot simulation and reinforcement learning experiments. I compare offline metrics with robot behavior on physical hardware and assess inference latency, memory use, and throughput.
+* **Robot software architecture and communication** — I define module boundaries and interface contracts and design message transport to bound latency and isolate faults. I build versioned deployments, health checks, and structured logging into the release workflow.
+* **Motor control and motion** — I work on closed-loop motor control, including loop timing and jitter, forward models, and gravity modeling and compensation. I optimize animation curves for robot motion.
 
 ---
 
@@ -16,8 +27,8 @@
 
 ## ✨ Highlights
 
-* Led development of a **20B‑parameter code‑completion LLM** and **shipped Copilot‑style IDE assistance** (VS Code extension + chat).
-* **60% faster training** on multi‑A100 clusters via DeepSpeed/Accelerate optimizations; automated distributed training & eval.
+* Led development of an internal **20B-parameter code-completion and chat model** at Shengqu Games and shipped a **VS Code extension**. [Work history](https://www.pengwz.info/)
+* Cut distributed LLM training wall-clock time by roughly **60% on four A100 GPUs** using DeepSpeed ZeRO and Accelerate, with automated training and evaluation. [Work history](https://www.pengwz.info/)
 * Productionized LLM APIs with **FastAPI on Docker**; deployed low‑latency serving with **vLLM**.
 * Built **transformer/GPT/BERT** models for **high‑frequency trading**, integrated into real‑time systems and dashboards.
 
@@ -36,13 +47,15 @@
 
 ## 🔧 Featured Projects
 
-* **DevAssistant** — AI pair‑programmer for your company APIs
+* **[DevAssistant](https://github.com/Miraclove/DevAssistant)** — API-aware code completion and developer assistance
 
-  * 20B LLM for code‑completion + fine‑tuned chat; **VS Code extension** for inline suggestions & API‑aware Q\&A.
+  * Code completion and fine-tuned chat, with a **VS Code extension** for inline suggestions and API-aware Q&A.
   * Low‑latency serving (vLLM), REST backend (FastAPI/Docker), custom evaluation for accuracy/speed.
   * **React/Next.js dashboard** for prompt management, logs, and evaluation reports.
 
-* **miraclove.github.io** — Personal site & tech notes — Personal site & tech notes
+* **[Robot Emotion Recognition](https://www.pengwz.info/posts/robot-emotion-recognition/)** — A browser demo that uses ONNX inference on camera input to animate a virtual lamp in response to facial expressions.
+
+* **miraclove.github.io** — Personal site & tech notes
 
   * Writing on LLM engineering, efficient training, and applied ML.
 
@@ -58,7 +71,7 @@
 
 * **Machine Learning Engineer Intern — Shengqu Games**
 
-  * Trained/served **20B LLM** for code completion; delivered a **VS Code extension** for real‑time assistance.
+  * Trained and served an internal developer model for code completion and chat, and delivered a **VS Code extension** for real-time assistance.
   * Optimized distributed training (**DeepSpeed/Accelerate**, 4×A100), shipped **FastAPI** microservices on Docker, and built a **custom evaluator**.
   * Built internal **Django/DRF** admin services (jobs, metrics, auth) and a **React** dashboard for telemetry & A/B evals.
 
@@ -70,7 +83,7 @@
 
 ---
 
-## 📚 Recent Focus
+## 📚 ML Systems Topics
 
 * Long‑context inference; structured tool‑use and multi‑step planners.
 * Cost control: quantized serving, distillation, cache hits; autoscaling.
@@ -86,7 +99,7 @@
 
 ## 🤝 Open to
 
-**AI product engineering · LLM platform/inference · ML infra · quant ML/analytics · developer tooling**
+**Robot learning · robotics software · AI product engineering · LLM platform/inference · ML infra · quant ML/analytics · developer tooling**
 
 If your team ships models that real users touch, I’d love to chat.
 
